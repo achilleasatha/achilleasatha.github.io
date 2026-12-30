@@ -5,6 +5,8 @@ on:
     tags:
       - "v*"
     paths:
+      - ".github/workflows/deploy-docker-tag.yml"
+      - ".github/workflows/deploy-image.yml"
       - "bin/entry_point.sh"
       - "Dockerfile"
       - "Gemfile"
@@ -14,6 +16,8 @@ on:
 
 jobs:
   build:
+    # Upstream-only job; skipped on this personal site.
+    if: github.repository == 'alshedivat/al-folio'
     runs-on: ubuntu-latest
 
     steps:
