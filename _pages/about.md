@@ -17,29 +17,29 @@ latest_posts:
   enabled: false
 ---
 
-## Staff ML Platform Engineer
+## Senior Platform Engineer
 
-I’m a Staff ML Platform Engineer based in the UK, currently at **Satalia (WPP)**, where I work on building scalable, production-grade platforms for **agentic and GenAI workflows**.
+I’m a Senior Platform Engineer based in the UK, currently at **EIT (Ellison Institute of Technology)**.
 
-My work sits at the intersection of **machine learning, distributed systems, and cloud infrastructure**, with a strong focus on enabling teams to ship ML and GenAI systems safely, reliably, and at scale.
+My work sits at the intersection of **machine learning, distributed systems, and cloud infrastructure**, with a strong focus on enabling teams to experiment with and ship traditional ML and GenAI systems safely, reliably, and at scale.
 
 ### I’m passionate about
 
 - ML platforms, MLOps & developer enablement ☁️
-- GenAI systems: agents, RAG, evaluation & governance
+- GenAI systems: agents, MCP, evals & governance
 - Cloud-native infrastructure (Kubernetes, IaC, service meshes)
 - Experimentation, observability & reliability in ML systems
 
 ### What I’m working on at the moment
 
-I’m leading infrastructure and platform efforts across multiple teams to deliver a **self-serve ML & GenAI Platform as a Service**, supporting large-scale investment in agentic workflows.
+I’m leading infrastructure and platform efforts across multiple teams to deliver and scale an **agentic platform** and building cloud infrastructure, including an HPC cluster with GPU inference nodes and workload scheduling and management to help accelerate research across life sciences, AI & robotics.
 
 This includes:
 
-- Kubernetes-based platforms (serverless with Knative, Istio service mesh)
-- CI/CD, templates, and reusable internal libraries
-- LLM observability, monitoring and governance (Langfuse, LiteLLM, safety tooling)
-- Production GenAI workloads (LLMs, multimodal, RAG) running on GPUs
+- Kubernetes-based platforms
+- CI/CD, templates, re-usable actions and internal libraries
+- LLM observability, monitoring and governance (Temporal, LiteLLM, evals, safety tooling)
+- HPC compute (Slurm, Slinky) - GPUs
 
 ### Professional experience
 
@@ -53,11 +53,9 @@ Previously, I’ve:
 - Worked on computer vision systems and applied reinforcement learning
 - Acted as technical lead and mentor across ML, MLOps, and platform teams
 
-My career spans industries including **advertising, hospitality, ride-hailing, travel, and large-scale consumer platforms**.
-
 ### Teaching & mentoring
 
-I regularly mentor engineers and data scientists on ML systems, MLOps best practices, and platform design. Earlier in my career, I delivered the _Data Analytics for Managers_ course at Product School in London.
+I regularly mentor engineers on ML systems, MLOps best practices, and platform design. Earlier in my career, I delivered the _Data Analytics for Managers_ course at Product School in London.
 
 ### Background
 
