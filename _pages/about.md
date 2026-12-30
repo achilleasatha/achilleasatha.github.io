@@ -2,22 +2,21 @@
 layout: about
 title: about
 permalink: /
-#subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
-#  more_info: >
-#    <p>555 your office number</p>
-#    <p>123 your address street</p>
-#    <p>Your City, State 12345</p>
 
-#news: true # includes a list of news items
-latest_posts: false # includes a list of the newest posts
-#selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
+
+announcements:
+  enabled: false # includes a list of news items
+
+latest_posts:
+  enabled: false
 ---
+
 ## Staff ML Platform Engineer
 
 I’m a Staff ML Platform Engineer based in the UK, currently at **Satalia (WPP)**, where I work on building scalable, production-grade platforms for **agentic and GenAI workflows**.
@@ -26,16 +25,17 @@ My work sits at the intersection of **machine learning, distributed systems, and
 
 ### I’m passionate about
 
-- ML platforms, MLOps & developer enablement ☁️  
-- GenAI systems: agents, RAG, evaluation & governance  
-- Cloud-native infrastructure (Kubernetes, IaC, service meshes)  
-- Experimentation, observability & reliability in ML systems  
+- ML platforms, MLOps & developer enablement ☁️
+- GenAI systems: agents, RAG, evaluation & governance
+- Cloud-native infrastructure (Kubernetes, IaC, service meshes)
+- Experimentation, observability & reliability in ML systems
 
 ### What I’m working on at the moment
 
 I’m leading infrastructure and platform efforts across multiple teams to deliver a **self-serve ML & GenAI Platform as a Service**, supporting large-scale investment in agentic workflows.
 
 This includes:
+
 - Kubernetes-based platforms (serverless with Knative, Istio service mesh)
 - CI/CD, templates, and reusable internal libraries
 - LLM observability, monitoring and governance (Langfuse, LiteLLM, safety tooling)
@@ -46,6 +46,7 @@ This includes:
 I have hands-on experience designing, building, and operating **end-to-end ML and GenAI systems in production**, from experimentation and modeling through to deployment, monitoring, and governance.
 
 Previously, I’ve:
+
 - Led development of large-scale experimentation platforms (A/B/n, switchbacks, bandits)
 - Owned ML systems serving **thousands of users and customers**
 - Built forecasting, cancellations, and time-series models in hospitality and travel
@@ -56,7 +57,7 @@ My career spans industries including **advertising, hospitality, ride-hailing, t
 
 ### Teaching & mentoring
 
-I regularly mentor engineers and data scientists on ML systems, MLOps best practices, and platform design. Earlier in my career, I delivered the *Data Analytics for Managers* course at Product School in London.
+I regularly mentor engineers and data scientists on ML systems, MLOps best practices, and platform design. Earlier in my career, I delivered the _Data Analytics for Managers_ course at Product School in London.
 
 ### Background
 
